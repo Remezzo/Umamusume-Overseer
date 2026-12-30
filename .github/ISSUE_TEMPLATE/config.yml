@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a bug
+    url: https://discord.gg/wpbd3hTBDc
+    about: Bug reports go to our Discord. Press "Export logs" in the panel and bring the file. It can hold trainer names, so send it to staff directly if you'd rather not post it.
+  - name: Ask a question or suggest something
+    url: https://discord.gg/wpbd3hTBDc
+    about: The quickest way to reach us and other players.
+  - name: Setup and FAQ
+    url: https://overseer.moe/faq/
+    about: Antivirus warnings, updates, languages, and where your data lives.

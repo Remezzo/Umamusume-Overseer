@@ -34,7 +34,7 @@
 
 ---
 
-> **Download the zip → double-click `Overseer.exe` inside → play.** It finds your game on any Steam drive, installs itself, opens its control panel and keeps itself up to date. No Python, no folders to copy, no guide to follow. If you can double-click, you're done.
+> **Download the zip → double-click the Overseer app inside → play.** It finds your game on any Steam drive, installs itself, opens its control panel and keeps itself up to date. No Python, no folders to copy, no guide to follow. If you can double-click, you're done.
 
 **Overseer is advice-first.** It reads what the game already knows and puts it in front of you in time; every decision stays yours. The handful of features that can press a button for you are **off until you switch them on**, and each one says exactly what it does.
 
@@ -399,7 +399,7 @@ The control panel lives at `127.0.0.1:1620` and opens for you when the game star
 ## Install, update, uninstall
 
 1. **Download the zip** from **[overseer.moe](https://overseer.moe/download/)** or from **[GitHub](https://github.com/Remezzo/Umamusume-Overseer/releases/latest)**, and unzip it. Both have the same file.
-2. **Double-click `Overseer.exe`.** Windows SmartScreen? *More info → Run anyway.* If your antivirus flags the overlay loader, that's a known false positive: allow-list the game folder (steps under [Troubleshooting](#troubleshooting)).
+2. **Double-click `Overseer-v1.3.5.exe`.** Windows SmartScreen? *More info → Run anyway.* If your antivirus flags the overlay loader, that's a known false positive: allow-list the game folder (steps under [Troubleshooting](#troubleshooting)).
 3. **That's it.** The game launches, the panel opens, and every feature above is a switch away. On the Japanese client, Overseer sets up its own launcher.
 
 **The panel tells you when an update is out** and installs it with a restart. *Check for updates*, under the version number, looks again at any time and brings back a version you skipped. Each update is signed, and Overseer refuses one that doesn't verify. (On 1.3.4 or older, download the new version once, from the site or GitHub, and run it; your settings stay. In those versions the update button is hidden behind the panel's top bar.) Translation packs update separately through *Check for pack updates*.
@@ -414,7 +414,7 @@ The control panel lives at `127.0.0.1:1620` and opens for you when the game star
 
 ## Troubleshooting
 
-- **Antivirus removed Overseer, or the installer says it was quarantined.** It's a false positive: Overseer loads itself into the game through a DLL, which is the shape some antivirus heuristics guess at. Overseer never changes your antivirus settings itself; to allow it, open *Windows Security → Virus & threat protection → Manage settings → Exclusions → Add or remove exclusions → Add an exclusion → Folder*, pick the game's install folder, then run `Overseer.exe` again. Other antivirus tools have the same option under "exclusions" or "allow list".
+- **Antivirus removed Overseer, or the installer says it was quarantined.** It's a false positive: Overseer loads itself into the game through a DLL, which is the shape some antivirus heuristics guess at. Overseer never changes your antivirus settings itself; to allow it, open *Windows Security → Virus & threat protection → Manage settings → Exclusions → Add or remove exclusions → Add an exclusion → Folder*, pick the game's install folder, then run the Overseer app you downloaded again. Other antivirus tools have the same option under "exclusions" or "allow list".
 - **The game won't launch.** Close any other mod or tool that injects into the game. Deleting `cri_mana_vpx.dll` from the game root alone puts the game back to vanilla. Never touch the file inside `Plugins\x86_64`: that one is the game's.
 - **The panel won't load.** The game has to be running: the panel at `127.0.0.1:1620` is served only while the game is open.
 - **JP shows "Communication error" (Code 102).** That's the game losing its connection to Cygames, most often through a VPN whose address is blocked. Try a different Japan server and press Retry. Overseer doesn't touch the game's network.
